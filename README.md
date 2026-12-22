@@ -2,7 +2,7 @@
 
 Общежитие принимает заявки жильцов на ремонт в комнатах.
 
-Автор: Меджидова Чакыр Сурхаевна, группа ЗП2.24
+Автор: Меджидова Чакар, группа ЗП2.24
 
 ## Состав системы
 - gateway — nginx, единственный вход :8080
@@ -24,4 +24,4 @@ curl http://localhost:8080/api/notifications
 
 ## Документация
 Схемы C4 — docs/architecture.md, картинки — docs/*.png, конфликт — git-conflict.md.
-Образы: ЛОГИН/dormitory-tenants:1.0, ЛОГИН/dormitory-maintenance-requests:1.0, ЛОГИН/dormitory-notify:1.0
+Образы: mddvc/dormitory-tenants:1.0, mddvc/dormitory-maintenance-requests:1.0, mddvc/dormitory-notify:1.0
